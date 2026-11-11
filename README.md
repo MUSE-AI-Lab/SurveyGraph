@@ -13,6 +13,7 @@ School of Artificial Intelligence, Shenzhen University
 **EMNLP 2026 Findings**
 
 <a href="https://arxiv.org/abs/2610.31317"><img src="https://img.shields.io/badge/arXiv-2610.31317-b31b1b" alt="arXiv"></a>
+<a href="https://aclanthology.org/2026.findings-emnlp.396/"><img src="https://img.shields.io/badge/Paper-Findings%20of%20EMNLP%202026-blue" alt="Paper"></a>
 <a href="requirements.txt"><img src="https://img.shields.io/badge/Python-3.10--3.12-3776ab?logo=python&logoColor=white" alt="Python"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-lightgrey" alt="License"></a>
 
